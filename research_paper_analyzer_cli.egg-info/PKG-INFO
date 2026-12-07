@@ -1,8 +1,0 @@
-Metadata-Version: 2.4
-Name: research-paper-analyzer-cli
-Version: 0.1.0
-Summary: Python CLI that analyzes research papers using local LLMs (Ollama)
-Requires-Python: >=3.10
-License-File: LICENSE
-Requires-Dist: requests>=2.31.0
-Dynamic: license-file
