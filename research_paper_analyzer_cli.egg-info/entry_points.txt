@@ -1,0 +1,2 @@
+[console_scripts]
+research-paper-analyzer = research_paper_analyzer.cli:main
