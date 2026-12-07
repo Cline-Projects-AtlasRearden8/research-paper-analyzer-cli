@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "research-paper-analyzer-cli"
+version = "0.1.0"
+description = "Python CLI that analyzes research papers using local LLMs (Ollama)"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31.0",
+]
+
+[project.scripts]
+research-paper-analyzer="research_paper_analyzer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["research_paper_analyzer*"]
